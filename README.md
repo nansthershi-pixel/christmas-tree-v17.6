@@ -1,5 +1,8 @@
 # christmas-tree-v17.6
 
+- `index.html`：冰蓝光粒版，自动演出约一分钟一轮
+- `color.html`：彩色三维版，支持手势（下面的操作表说的是这一版）
+
 极光雪山下的三维圣诞树，单个 `index.html`，双击就能打开。
 
 ## 放到 GitHub Pages
@@ -27,4 +30,4 @@
 
 手势识别首次打开时需要联网下载约 10 MB，摄像头画面只在本机处理。
 
-使用了 three.js（MIT）、MediaPipe Hands（Apache-2.0）和 Cormorant Garamond 字体（OFL）。
+使用了 three.js（MIT）、MediaPipe Hands（Apache-2.0）和 Cormorant Garamond、Pinyon Script 字体（OFL）。
